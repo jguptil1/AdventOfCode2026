@@ -34,7 +34,7 @@ The challenges will progressively transition from fundamental Python programming
 | Challenge | Topic | Status |
 |---|---|---|
 | 01 | Dictionaries and Aggregation | Complete |
-| 02 | Lists and Tuples | Not Started |
+| 02 | Lists and Tuples | Complete |
 | 03 | String Manipulation | Not Started |
 | 04 | Sets | Not Started |
 | 05 | Control Flow | Not Started |
